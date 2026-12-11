@@ -1,1 +1,142 @@
-# strategy
+# Research Bricks Strategy
+
+A working document for the strategy, vision and positioning of Research Bricks.
+
+The questions below are an agenda for discussion, not settled decisions. Work through them together, one section at a time. Record agreed decisions, keep unanswered questions open, and distinguish assumptions from evidence. Revisit earlier choices as we learn.
+
+## 1. Purpose & vision
+
+*Why do we exist, and what future do we want to help create?*
+
+- **Purpose:** Why does Research Bricks need to exist?
+- **Mission:** What do we want to accomplish, and for whom?
+- **Vision:** What should the world of research look like if we succeed?
+- **Values:** What principles are important to us? What should we never compromise on?
+- **Ambition:** How far do we want to take this project?
+
+## 2. Customer & market
+
+*Who are we doing this for, and what do they need?*
+
+- **Target audiences:** Who might use, buy, contribute to or benefit from Research Bricks?
+- **Customer needs:** What are people trying to achieve? What functional, emotional and social needs are involved?
+- **Problems:** Where do people struggle today? Which problems matter most?
+- **Current behavior and alternatives:** How do people solve these problems now, including manual work, existing tools and doing nothing?
+- **Market:** What segments exist? Which are most promising, and what do we know about their needs?
+- **Evidence:** Which needs have we observed, and which are still assumptions?
+
+## 3. Value proposition
+
+*What value do we create for people?*
+
+- **Core value:** What outcome should Research Bricks help someone achieve?
+- **Functional value:** What becomes easier, better or more possible?
+- **Emotional value:** How should using Research Bricks make someone feel?
+- **Social value:** Does it help people collaborate, share knowledge or establish trust?
+- **Pain relievers and gain creators:** Which problems do we alleviate and which desired outcomes do we enable?
+- **Evidence of value:** How will we demonstrate that these benefits are real?
+
+## 4. Positioning
+
+*Why would the right people choose Research Bricks over their alternatives?*
+
+- **Competitive alternatives:** What would people use if Research Bricks did not exist?
+- **Unique capabilities:** What can we offer that those alternatives cannot, or cannot offer as well?
+- **Customer value:** Why do these differences matter?
+- **Target customers:** For whom is that value particularly important?
+- **Market category:** What kind of product should people understand Research Bricks to be?
+- **Positioning statement:** How can we summarize our audience, category, value and differentiation?
+- **Reasons to believe:** What evidence supports our positioning?
+
+## 5. Business model
+
+*How can we create, deliver and sustain value?*
+
+- **Revenue model:** Who might pay, for what, and how?
+- **Pricing:** What pricing principles or models are appropriate?
+- **Costs and resources:** What do we need to develop, operate and maintain the product?
+- **Channels and relationships:** How will people access the product and receive support?
+- **Key activities and partners:** What should we do ourselves, and where should we collaborate?
+- **Open-source strategy:** What should remain open? How can the business coexist with independent open projects and contributors?
+- **Sustainability:** What conditions would make the model viable over time?
+
+## 6. Product strategy
+
+*What should we build to deliver the value we promise?*
+
+- **Product vision:** What should the product make possible?
+- **Core use cases:** Which jobs and research workflows should we address first?
+- **Core capabilities:** What must the product be able to do?
+- **Design principles:** How should the product work and feel?
+- **Scope and non-goals:** What will we deliberately not build?
+- **Priorities:** What should we prototype, test and develop first?
+- **Trust and quality:** How should we address methodological rigor, transparency, privacy and reliability?
+
+## 7. Brand strategy
+
+*What should Research Bricks stand for in people's minds?*
+
+- **Brand promise:** What should people consistently be able to expect from us?
+- **Brand personality:** What kind of character should the brand have?
+- **Desired perception:** How do we want people to describe and remember Research Bricks?
+- **Brand values:** Which values should be visible in our behavior and communication?
+- **Brand architecture:** How should the product, its components and independent projects relate to one another?
+
+## 8. Messaging
+
+*What do we tell people, and how do we tell it?*
+
+- **Brand narrative:** What is our story?
+- **Core message and key messages:** What should people understand and remember first?
+- **Supporting arguments:** What examples and evidence substantiate our messages?
+- **Voice & tone:** How should our language sound in different situations?
+- **Terminology:** What names and words do we use, and which do we avoid?
+- **Taglines and metaphors:** Which short phrases or ideas help communicate our positioning?
+- **Examples:** How do we translate this into website copy, interface text, documentation and other communication?
+
+## 9. Visual identity
+
+*How should Research Bricks look?*
+
+- **Visual concept:** What should our appearance communicate?
+- **Logo and symbols:** What visual identifiers do we need?
+- **Colors:** What palette supports the desired identity?
+- **Typography:** What typographic choices support clarity and personality?
+- **Imagery:** How should illustrations, icons, photography and motion be used?
+- **Design system:** How should the visual identity translate consistently into our website, product and other materials?
+
+## 10. Go-to-market
+
+*How do we reach the people who could benefit from Research Bricks?*
+
+- **Initial audience:** Which users or customer segments should we reach first?
+- **Distribution:** How will people discover, access and start using the product?
+- **Marketing:** Which messages and channels are most appropriate?
+- **Community:** How can users and contributors participate?
+- **Partnerships:** Which relationships could help us deliver and distribute value?
+- **Sales and adoption:** How might people or organizations move from discovery to sustained use?
+
+## 11. Validation & learning
+
+*How do we know whether our choices are right?*
+
+- **Assumptions:** What are we assuming about people, the market, value and feasibility?
+- **Uncertainties:** Which unanswered questions could change our direction?
+- **Experiments:** How can we test the most important assumptions with the least unnecessary work?
+- **Feedback:** How will we learn from researchers, developers, contributors and actual usage?
+- **Success criteria:** What outcomes and evidence would indicate that we are on the right track?
+- **Iteration:** When should we revisit our strategy, and how will we record what we learn?
+
+---
+
+## Related repositories
+
+- [Platform](https://github.com/researchbricks/platform): product development and implementation.
+- [Branding](https://github.com/researchbricks/branding): messaging and brand identity guidelines derived from the strategy.
+
+## Frameworks for inspiration
+
+- Strategyzer: [Business Model Canvas](https://www.strategyzer.com/library/the-business-model-canvas) and [Value Proposition Canvas](https://www.strategyzer.com/library/the-value-proposition-canvas).
+- April Dunford: [Positioning resources](https://www.aprildunford.com/).
+
+These frameworks are starting points, not mandatory processes. Keep the structure useful and proportionate to the project's stage.
