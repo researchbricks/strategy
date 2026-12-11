@@ -8,7 +8,16 @@ The questions below are an agenda for discussion, not settled decisions. Work th
 
 *Why do we exist, and what future do we want to help create?*
 
-- **Purpose:** Why does Research Bricks need to exist?
+### Purpose
+
+**Make better research possible for everyone.**
+
+We believe everyone who wants to conduct research should have access to good research methods and tools, regardless of their technical expertise or institutional affiliation. Democratizing this access is a fundamental value in itself.
+
+By removing barriers to better tools and methods, we aim to make higher-quality research possible for more people. Research can help us understand the world and one another, uncover blind spots and make better-informed decisions. The aim is to expand people's possibilities, not to oblige everyone to conduct research or to put research above human judgment, dialogue, lived experience or ethical considerations.
+
+### Open questions
+
 - **Mission:** What do we want to accomplish, and for whom?
 - **Vision:** What should the world of research look like if we succeed?
 - **Values:** What principles are important to us? What should we never compromise on?
