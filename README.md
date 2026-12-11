@@ -16,9 +16,30 @@ We believe everyone who wants to conduct research should have access to good res
 
 By removing barriers to better tools and methods, we aim to make higher-quality research possible for more people. Research can help us understand the world and one another, uncover blind spots and make better-informed decisions. The aim is to expand people's possibilities, not to oblige everyone to conduct research or to put research above human judgment, dialogue, lived experience or ethical considerations.
 
-### Open questions
+### Mission
 
-- **Mission:** What do we want to accomplish, and for whom?
+**Make research tools and methods accessible, help people use them well, and learn together what works, what doesn't, and why.**
+
+Our mission has four pillars:
+
+- **Access:** Make research tools easy to discover, access, use and combine in real research workflows. Reduce technical and practical barriers, whether a tool is new and difficult to install or mature but difficult to integrate.
+- **Knowledge:** Help people find reliable methodological knowledge, relevant research and useful resources. Build on existing work, credit its authors and point people to good sources rather than unnecessarily reproducing them.
+- **Application:** Help people apply research methods thoughtfully and critically. Make methodological foundations, appropriate uses, limitations and practical guidance accessible at the point of use. This includes methods that do not inherently require software, such as formulating a research question or preparing an interview.
+- **Shared learning:** Encourage people to share experiences, experiments, results, uncertainties and methodological reflections, from informal exchanges to scientific publications. Contribute original research and facilitate dialogue through existing communities, publications, forums and events where appropriate. We do not need to own or host the community ourselves.
+
+The contribution of Research Bricks is to connect research tools, methodological knowledge and their practical application. Reuse and connect what already exists, and contribute new work where it adds value. These are commitments and directions, not claims about features that have already been implemented.
+
+### Agreed principle: AI supports human judgment
+
+Keep people and their research goals at the center, not AI. AI is one possible research tool, not the defining purpose of Research Bricks.
+
+Use AI to offer another perspective, ask critical questions, highlight possible blind spots and assist with research tasks. Never treat it as the arbiter of good or bad research or let its advice dictate the research process.
+
+Be transparent about AI involvement and the limitations of its advice. Model outputs are shaped by training data, model design, instructions and context; they can emphasize some perspectives and overlook others. AI advice is not neutral, may be incomplete or mistaken, and should remain open to critical scrutiny. Explain relevant limitations and disclose what is known about the models and their use, without inventing details about training data.
+
+Researchers retain responsibility for methodological choices, interpretation and decisions. AI should inform their judgment, not replace it.
+
+### Open questions
 - **Vision:** What should the world of research look like if we succeed?
 - **Values:** What principles are important to us? What should we never compromise on?
 - **Ambition:** How far do we want to take this project?
@@ -81,6 +102,8 @@ By removing barriers to better tools and methods, we aim to make higher-quality 
 - **Priorities:** What should we prototype, test and develop first?
 - **Trust and quality:** How should we address methodological rigor, transparency, privacy and reliability?
 
+**Agreed direction:** Apply the [AI principle](#agreed-principle-ai-supports-human-judgment) throughout the product, including Buddy and any AI-enabled Bricks. When developing the product, explore how each Brick can make its methodological foundations, suitable uses, limitations, sources and evidence visible, and support sharing experiments and experiences. AI may help people critically reflect on research questions or interview guides, but must not be presented as a final methodological authority. The implementation and validation of these ideas remain open.
+
 ## 7. Brand strategy
 
 *What should Research Bricks stand for in people's minds?*
@@ -101,6 +124,7 @@ By removing barriers to better tools and methods, we aim to make higher-quality 
 - **Voice & tone:** How should our language sound in different situations?
 - **Terminology:** What names and words do we use, and which do we avoid?
 - **Taglines and metaphors:** Which short phrases or ideas help communicate our positioning?
+  - Working message to explore (not an approved slogan): "Let AI help your research, not dictate it."
 - **Examples:** How do we translate this into website copy, interface text, documentation and other communication?
 
 ## 9. Visual identity
