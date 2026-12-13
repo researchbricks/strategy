@@ -39,8 +39,18 @@ Be transparent about AI involvement and the limitations of its advice. Model out
 
 Researchers retain responsibility for methodological choices, interpretation and decisions. AI should inform their judgment, not replace it.
 
+### Vision
+
+**A world where anyone can easily build on advances in research, and where exploring, questioning and sharing methods is a natural part of doing research.**
+
+New research methods and tools can be explored and applied without unnecessary technical or practical barriers. Advances need not remain confined to academic publications before becoming usable. People can experiment with emerging techniques, understand their methodological foundations and limitations, and share what they learn.
+
+Knowledge and experience can flow in both directions across academic, commercial, fundamental and applied research contexts. Researchers can build on each other's discoveries and practical experiences, regardless of their technical background. Technical expertise remains valuable, but lacking it should not unnecessarily exclude people.
+
+Exploring, questioning and sharing methods becomes easier and more natural in everyday research, rather than an obligation to adopt every new technique. The aim is to enable a culture of critical inquiry and shared learning, not to prescribe how everyone must conduct research.
+
 ### Open questions
-- **Vision:** What should the world of research look like if we succeed?
+
 - **Values:** What principles are important to us? What should we never compromise on?
 - **Ambition:** How far do we want to take this project?
 
