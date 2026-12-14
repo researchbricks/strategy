@@ -49,9 +49,40 @@ Knowledge and experience can flow in both directions across academic, commercial
 
 Exploring, questioning and sharing methods becomes easier and more natural in everyday research, rather than an obligation to adopt every new technique. The aim is to enable a culture of critical inquiry and shared learning, not to prescribe how everyone must conduct research.
 
+### Values
+
+Our values guide our decisions, especially when they conflict with commercial interests or convenience.
+
+#### Accessibility
+
+Everyone who wants to conduct good research should have the opportunity to do so. Access to knowledge and the means of acquiring knowledge helps people understand the world, participate in society and make informed decisions about their own future. Remove unnecessary technical, practical and financial barriers. Accessibility does not mean every service must be free: infrastructure and convenience can have real costs. Preserve independent ways of accessing and using research methods and tools wherever possible.
+
+#### Openness
+
+Share knowledge and technology so others can inspect, question, reuse and develop them in ways we may not anticipate. Develop our own research methods and algorithms as openly as possible, making them available for scientific scrutiny rather than relying on trust in our organization. Prefer open technology and standards, and contribute back where we can. Openness is our guiding principle, not a requirement we impose on every researcher. Be explicit about the limits of openness when using third-party technology.
+
+#### Scientific integrity
+
+Be honest about how methods work, what the evidence supports, where they fail and what remains unknown, even when disclosure is commercially inconvenient. Make methods open to criticism and evaluation. Treat limitations, bias, mistakes and unexpected results as opportunities to learn and improve. Never imply that a method is validated merely because it is available through Research Bricks.
+
+#### Human agency
+
+Enable informed choices without imposing a particular research approach, tool or AI assistant. Make relevant implementation details, model identity, research-facing prompts, inputs, data flows and limitations readily understandable and inspectable to the extent they are known and accessible. Clearly identify information that is unavailable. Researchers should know where their data is held, retain control over their workflows and be able to export their data and work with alternatives without artificial lock-in. Follow the [principle that AI supports human judgment](#agreed-principle-ai-supports-human-judgment).
+
+#### Simplicity
+
+Remove unnecessary complexity from tools, workflows, interfaces, visuals and language without sacrificing accuracy or depth. Use technical terms when they add precision, not to signal expertise. Respect people's time: say or show only what adds value. When an explanation becomes unnecessarily complicated, reconsider whether we understand the idea well enough and have found the right mental model. Simplicity is the result of understanding something well enough to make it accessible to others.
+
+#### Curiosity
+
+Stay open to new questions, methods and technologies. Experiment, challenge assumptions and investigate limitations instead of accepting familiar approaches uncritically or adopting novelty for its own sake.
+
+#### Collaboration
+
+Recognize that no individual or organization has all the answers. Build on existing research, software and open standards, credit contributors and share what we learn. Support the communities that make Research Bricks possible rather than appropriating their work.
+
 ### Open questions
 
-- **Values:** What principles are important to us? What should we never compromise on?
 - **Ambition:** How far do we want to take this project?
 
 ## 2. Customer & market
@@ -100,6 +131,8 @@ Exploring, questioning and sharing methods becomes easier and more natural in ev
 - **Open-source strategy:** What should remain open? How can the business coexist with independent open projects and contributors?
 - **Sustainability:** What conditions would make the model viable over time?
 
+**Direction to explore: open foundations and optional paid services.** Keep our own research methods and algorithms as open and independently usable as possible. Explore paid services that provide additional convenience or cover real operating costs, such as cloud computing, storage, AI execution and collaboration. Aim to preserve a self-managed alternative and data portability rather than making paid hosting compulsory. Explore ways for a portion of commercial value to flow back to contributors and maintainers. Pricing, licensing, funding mechanisms and the precise scope of open and paid components remain to be decided.
+
 ## 6. Product strategy
 
 *What should we build to deliver the value we promise?*
@@ -113,6 +146,12 @@ Exploring, questioning and sharing methods becomes easier and more natural in ev
 - **Trust and quality:** How should we address methodological rigor, transparency, privacy and reliability?
 
 **Agreed direction:** Apply the [AI principle](#agreed-principle-ai-supports-human-judgment) throughout the product, including Buddy and any AI-enabled Bricks. When developing the product, explore how each Brick can make its methodological foundations, suitable uses, limitations, sources and evidence visible, and support sharing experiments and experiences. AI may help people critically reflect on research questions or interview guides, but must not be presented as a final methodological authority. The implementation and validation of these ideas remain open.
+
+**Open and proprietary technology:** Prefer open technology for our own work, while respecting researchers' freedom to use external closed technology. Research Bricks may also need to rely on proprietary third-party services (for example, an AI model for Buddy) when an appropriate open alternative is not feasible. Disclose those dependencies, what is and is not inspectable, and their known limitations.
+
+**Possible Brick catalog or store (direction to explore):** Third-party Bricks with closed dependencies need not be excluded solely because they are closed. If we publish or distribute them, make their provenance, dependencies, known biases, evaluation results, untested conditions and limits of inspectability clear to users before use. Disclosure applies to open tools too; openness alone does not establish quality. A listing must not imply scientific endorsement or complete validation. Admission criteria, evaluation requirements, treatment of serious risks and the design of any catalog remain open.
+
+**Buddy:** Explore open models and providers alongside proprietary alternatives, considering methodological transparency, practical feasibility and cost. No model or provider has been selected.
 
 ## 7. Brand strategy
 
