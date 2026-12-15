@@ -81,9 +81,13 @@ Stay open to new questions, methods and technologies. Experiment, challenge assu
 
 Recognize that no individual or organization has all the answers. Build on existing research, software and open standards, credit contributors and share what we learn. Support the communities that make Research Bricks possible rather than appropriating their work.
 
-### Open questions
+### Ambition
 
-- **Ambition:** How far do we want to take this project?
+Build a high-quality toolkit that genuinely helps researchers. This is the primary measure of success.
+
+The larger ambition is for an ecosystem to grow around it, in which researchers, developers and other contributors can build on each other's work, share tools and knowledge, and improve research together.
+
+International adoption would be welcome, but geographic reach and scale are not goals in themselves. Prioritize genuine value and quality over growth for its own sake.
 
 ## 2. Customer & market
 
