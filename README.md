@@ -100,6 +100,40 @@ International adoption would be welcome, but geographic reach and scale are not 
 - **Market:** What segments exist? Which are most promising, and what do we know about their needs?
 - **Evidence:** Which needs have we observed, and which are still assumptions?
 
+### Initial audience
+
+Start with UX researchers and their immediate collaborators in applied research, particularly the founder's own consultancy practice. This is a practical starting point because of direct domain knowledge, access to users and short feedback loops, not evidence that UX research is the largest or most attractive market. Academic researchers, other applied researchers, professionals and independent researchers remain relevant potential audiences. No order of expansion has been agreed. Initially focus on workflows feasible on personal computers or with modest computing resources rather than specialized high-performance computing.
+
+### Observed problems and needs
+
+The following are grounded in the founder's experience, not yet validated across the market:
+
+- **Discovery:** Find suitable tools and methods quickly.
+- **Accessibility:** Use tools without repeated installation, programming or operating-system compatibility problems.
+- **Interoperability:** Combine tools without manual copying, conversion and transfer.
+- **Reusability:** Avoid repeatedly generating or installing temporary solutions.
+- **Collaboration:** Share tools and workflows with colleagues regardless of technical background.
+- **Reliability:** Understand how well tools work, their evidence and limitations.
+- **Reproducibility:** Reconstruct and repeat research processes.
+- **Context fragmentation:** Keep research questions, client commitments, communications, documents, recordings and findings connected across the project rather than repeatedly reconstructing context for people or AI.
+
+Limited project time compounds these problems. Examples include transcribing existing recordings with Whisper, extracting screenshots from think-aloud videos using disposable AI-generated Python scripts, prompting AI for grounded-theory coding or thematic analysis, and combining audio and visual analysis for richer interview transcripts. Richer transcripts are a desired capability, not an established validated method.
+
+### Current workflow: consultancy example
+
+- Sales and briefing: Teams meetings, Fathom recordings/transcripts, email and documents.
+- Research preparation: consolidate client context and create kickoff documents and research plans in Word.
+- Recruitment: email and Excel.
+- Data collection: Teams, Fathom and occasional smartphone recordings.
+- Analysis: manually gather transcripts, research questions and prior commitments; use ChatGPT, scripts and Miro; repeatedly formulate methodological prompts.
+- Synthesis and design: transfer findings, quotations and screenshots to Miro and Figma.
+
+This is one illustrative workflow, not a comprehensive map of UX research or design. Map the full UX research and design process, including existing tools, handoffs, possible automation and tasks where human judgment should remain central. Explore how the product can help researchers discover useful automation opportunities without assuming that every technically automatable task should be automated.
+
+### Hypothesis: shared foundations for AI-assisted work
+
+AI can generate code quickly, but reviewing, testing and methodologically validating that code takes time. Repeated ad hoc generation may waste effort and lose reusable knowledge. Explore whether shared, inspectable, tested Bricks can let researchers and AI build on a common foundation, distributing the cost of validation and improving reuse. Distinguish software correctness from methodological validity. Validate this hypothesis with other researchers; its prevalence and benefits are not yet established.
+
 ## 3. Value proposition
 
 *What value do we create for people?*
@@ -156,6 +190,8 @@ International adoption would be welcome, but geographic reach and scale are not 
 **Possible Brick catalog or store (direction to explore):** Third-party Bricks with closed dependencies need not be excluded solely because they are closed. If we publish or distribute them, make their provenance, dependencies, known biases, evaluation results, untested conditions and limits of inspectability clear to users before use. Disclosure applies to open tools too; openness alone does not establish quality. A listing must not imply scientific endorsement or complete validation. Admission criteria, evaluation requirements, treatment of serious risks and the design of any catalog remain open.
 
 **Buddy:** Explore open models and providers alongside proprietary alternatives, considering methodological transparency, practical feasibility and cost. No model or provider has been selected.
+
+**Direction to explore: integration and project context.** Bricks may connect to existing services (such as email, Word, Fathom, Miro and Figma) through authorized APIs, as well as perform research methods and data processing. Explore data access, transfer and publication as uses of the same Brick concept, not necessarily separate technical types. Investigate how relevant project context can remain available across workflows and AI interactions, with appropriate permissions and researcher control. Specific integrations, architecture and feasibility remain open.
 
 ## 7. Brand strategy
 
