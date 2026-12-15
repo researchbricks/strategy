@@ -130,6 +130,28 @@ Limited project time compounds these problems. Examples include transcribing exi
 
 This is one illustrative workflow, not a comprehensive map of UX research or design. Map the full UX research and design process, including existing tools, handoffs, possible automation and tasks where human judgment should remain central. Explore how the product can help researchers discover useful automation opportunities without assuming that every technically automatable task should be automated.
 
+### Working activity map: UX research and design
+
+A provisional, non-linear inventory to investigate, not a validated process model:
+
+- Project definition: briefing, stakeholder conversations, problem exploration and scope.
+- Exploration: desk research, literature, existing data and benchmarking.
+- Research preparation: research questions, method selection, plans and discussion guides.
+- Recruitment: screening, scheduling, consent and participant management.
+- Data collection: interviews, observations, surveys, usability testing and analytics.
+- Data preparation: transcription, anonymization, cleaning, screenshots and structuring.
+- Analysis: coding, thematic analysis, statistics and behavioral analysis.
+- Synthesis: patterns, insights, needs, journeys and recommendations.
+- Ideation: brainstorming, concepts and possible solutions.
+- Design: wireframes, interaction design, visual design and prototypes.
+- Evaluation: concept testing, usability, accessibility and experiments.
+- Communication: reporting, presentations and stakeholder handover.
+- Follow-up: measuring effects, iteration, knowledge management and reuse.
+
+Collaboration, project context, documentation, privacy and quality assurance cut across these activities. For each activity, investigate current tools, friction, opportunities for automation or human support, methodological constraints and integration needs.
+
+**Additional observed example:** Installing and launching Jupyter for a short Python notebook task required Homebrew, terminal troubleshooting and remembering installation steps. Even established applications can impose unnecessary setup costs. The need is rapid access to a working tool, not necessarily a new algorithm.
+
 ### Hypothesis: shared foundations for AI-assisted work
 
 AI can generate code quickly, but reviewing, testing and methodologically validating that code takes time. Repeated ad hoc generation may waste effort and lose reusable knowledge. Explore whether shared, inspectable, tested Bricks can let researchers and AI build on a common foundation, distributing the cost of validation and improving reuse. Distinguish software correctness from methodological validity. Validate this hypothesis with other researchers; its prevalence and benefits are not yet established.
@@ -192,6 +214,8 @@ AI can generate code quickly, but reviewing, testing and methodologically valida
 **Buddy:** Explore open models and providers alongside proprietary alternatives, considering methodological transparency, practical feasibility and cost. No model or provider has been selected.
 
 **Direction to explore: integration and project context.** Bricks may connect to existing services (such as email, Word, Fathom, Miro and Figma) through authorized APIs, as well as perform research methods and data processing. Explore data access, transfer and publication as uses of the same Brick concept, not necessarily separate technical types. Investigate how relevant project context can remain available across workflows and AI interactions, with appropriate permissions and researcher control. Specific integrations, architecture and feasibility remain open.
+
+**Direction to explore: application access.** In addition to executing Bricks and connecting to external services, explore opening existing research applications directly from a shared workspace, potentially with on-demand browser-based environments such as JupyterLite, or links to external applications. Reuse existing software rather than rebuilding it. Investigate file compatibility, runtime limitations, security and setup costs before choosing an implementation. Whether application launchers or integrations should themselves be Bricks remains open.
 
 ## 7. Brand strategy
 
