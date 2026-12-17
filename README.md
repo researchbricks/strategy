@@ -130,6 +130,12 @@ Limited project time compounds these problems. Examples include transcribing exi
 
 This is one illustrative workflow, not a comprehensive map of UX research or design. Map the full UX research and design process, including existing tools, handoffs, possible automation and tasks where human judgment should remain central. Explore how the product can help researchers discover useful automation opportunities without assuming that every technically automatable task should be automated.
 
+### What the project folder already does well
+
+In the founder's practice, the research plan and transcripts live in local folders alongside links to Teams meetings and emails. Miro helps map the findings at the end. There is no single place to see how the whole study fits together.
+
+The folder offers something worth preserving. Researchers know where their files are, can open them in familiar applications, back them up and pass them to a colleague. They want to keep those freedoms while gaining a clearer view of the project.
+
 ### Working activity map: UX research and design
 
 A provisional, non-linear inventory to investigate, not a validated process model:
@@ -167,6 +173,28 @@ AI can generate code quickly, but reviewing, testing and methodologically valida
 - **Pain relievers and gain creators:** Which problems do we alleviate and which desired outcomes do we enable?
 - **Evidence of value:** How will we demonstrate that these benefits are real?
 
+### Working value proposition
+
+> Research Bricks brings research tools, methods and knowledge together in a flexible workspace where researchers can think, experiment and build on each other's work.
+
+These are intended benefits grounded in the founder's experience. Their importance to other researchers remains to be tested.
+
+- **Tools.** Discover and try a method, run a tool or convert a file without repeatedly solving installation and compatibility problems. Reuse a workflow and share it with a colleague who has a different technical background.
+- **Workspace.** See how questions, sources, methods and findings relate. Act on the material directly and retrace how a result was produced. Keep the freedom to work elsewhere at any point.
+- **Community.** Learn from others' experiments, exchange criticism and improve tools together. The tools and workspace should already be useful to someone working alone.
+
+### Emotional value
+
+An overview can bring peace of mind and a sense of control. Having tools within reach can make unfamiliar methods exciting to explore and give researchers confidence that they can handle unexpected problems. Being able to switch tools freely also makes it easier to try something new.
+
+**Informed confidence** matters even before adoption. A researcher may need to persuade colleagues to allow a small experiment. Knowing who tested a tool, under which conditions, where it failed and what remains uncertain helps them explain why a trial is worthwhile and what the team should check before relying on its results.
+
+### Social value and shared validation
+
+Researchers can ask peers to challenge a choice of method or share how a tool performed in a different setting. Makers can gain recognition, find collaborators and invite criticism of an early tool whose validity is still uncertain. These exchanges can happen in existing communities, papers or events.
+
+Preserve the distinction between peer feedback, evidence that the software works as described and evidence that the method suits a particular research question. Shared validation is valuable when others can inspect the tests, reproduce them and report conflicting results.
+
 ## 4. Positioning
 
 *Why would the right people choose Research Bricks over their alternatives?*
@@ -178,6 +206,10 @@ AI can generate code quickly, but reviewing, testing and methodologically valida
 - **Market category:** What kind of product should people understand Research Bricks to be?
 - **Positioning statement:** How can we summarize our audience, category, value and differentiation?
 - **Reasons to believe:** What evidence supports our positioning?
+
+### Working positioning hypothesis
+
+A flexible research environment is one possible category. Compare it with the combination researchers already use — project folders, individual tools, ad hoc scripts and familiar collaboration software. Investigate when a connected overview matters enough to change habits and when access to a single tool is sufficient. Researchers may continue to organize their work in Miro or present findings in Miro, Word or PowerPoint. The category and differentiation remain open.
 
 ## 5. Business model
 
@@ -216,6 +248,20 @@ AI can generate code quickly, but reviewing, testing and methodologically valida
 **Direction to explore: integration and project context.** Bricks may connect to existing services (such as email, Word, Fathom, Miro and Figma) through authorized APIs, as well as perform research methods and data processing. Explore data access, transfer and publication as uses of the same Brick concept, not necessarily separate technical types. Investigate how relevant project context can remain available across workflows and AI interactions, with appropriate permissions and researcher control. Specific integrations, architecture and feasibility remain open.
 
 **Direction to explore: application access.** In addition to executing Bricks and connecting to external services, explore opening existing research applications directly from a shared workspace, potentially with on-demand browser-based environments such as JupyterLite, or links to external applications. Reuse existing software rather than rebuilding it. Investigate file compatibility, runtime limitations, security and setup costs before choosing an implementation. Whether application launchers or integrations should themselves be Bricks remains open.
+
+### Provide structure without imposing a process
+
+Thinking, organizing, doing and learning overlap. Studies often reuse familiar components in different combinations. Let researchers arrange them around the needs of each project.
+
+**Canvas concept to test.** A researcher might group a brief, subquestions, meeting links, screenshots and reminders around a question. Adding thematic analysis could bring guidance on when it fits, how to use it and common pitfalls into view. The researcher could then work directly with the relevant transcripts and revise the grouping as the study develops. A canvas is one possible way to offer that overview.
+
+### Keep the project usable outside Research Bricks
+
+Researchers should be able to move between Research Bricks, their file manager and other applications throughout a study. They should know where their work lives and remain able to continue if they stop using Research Bricks.
+
+**Folder connection to test.** Let a researcher select an existing folder and work with the same recognizable files, such as an MP4 recording and a VTT transcript. Test whether a colleague can correct the transcript in another editor, return to the workspace and find the correction without importing a second copy. Check how renames, concurrent edits and broken links affect the project.
+
+**Open question.** If the researcher leaves, how can they also retain the context they added, including notes, groupings and links between questions, evidence and findings? The storage and synchronization design remains open.
 
 ## 7. Brand strategy
 
