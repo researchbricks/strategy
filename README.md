@@ -87,6 +87,10 @@ Build a high-quality toolkit that genuinely helps researchers. This is the prima
 
 The larger ambition is for an ecosystem to grow around it, in which researchers, developers and other contributors can build on each other's work, share tools and knowledge, and improve research together.
 
+People should be able to create, exchange and adapt Bricks, skills and methods independently of the founder and the Research Bricks platform. A compatible platform built by another team can be a sign of success. Ask what prompted it. A specialist community may need a different interface, or the team may have discovered a limitation we can address.
+
+The founder can continue to lead the platform while others develop alternatives. Sharing maintenance over time would help the platform endure. The project can succeed even if it never generates personal income for its founder.
+
 International adoption would be welcome, but geographic reach and scale are not goals in themselves. Prioritize genuine value and quality over growth for its own sake.
 
 ## 2. Customer & market
@@ -223,7 +227,17 @@ A flexible research environment is one possible category. Compare it with the co
 - **Open-source strategy:** What should remain open? How can the business coexist with independent open projects and contributors?
 - **Sustainability:** What conditions would make the model viable over time?
 
-**Direction to explore: open foundations and optional paid services.** Keep our own research methods and algorithms as open and independently usable as possible. Explore paid services that provide additional convenience or cover real operating costs, such as cloud computing, storage, AI execution and collaboration. Aim to preserve a self-managed alternative and data portability rather than making paid hosting compulsory. Explore ways for a portion of commercial value to flow back to contributors and maintainers. Pricing, licensing, funding mechanisms and the precise scope of open and paid components remain to be decided.
+### Financial sustainability
+
+Keep our own methods and algorithms as open and independently usable as possible. We welcome commercial services and compatible products, including those built by others. Fair prices can cover operating costs, compensate people for their work and leave room for profit. Avoid exploiting dependence, especially where fees consume funds intended for public-interest research. Preserve a practical choice to self-host, take data elsewhere and continue working with it.
+
+Funding options to explore include:
+
+- Managed hosting, cloud computing, storage, AI services and team collaboration.
+- Enterprise support, consultancy, training and custom development.
+- Sponsorships, donations and research grants.
+
+Explore ways to share revenue with contributors and maintainers. Invite people to share improvements and what they learn from adapting the software. Whether licenses should require reciprocity, and for which components, remains open. No pricing or funding model has been selected.
 
 ## 6. Product strategy
 
@@ -256,6 +270,8 @@ Thinking, organizing, doing and learning overlap. Studies often reuse familiar c
 **Canvas concept to test.** A researcher might group a brief, subquestions, meeting links, screenshots and reminders around a question. Adding thematic analysis could bring guidance on when it fits, how to use it and common pitfalls into view. The researcher could then work directly with the relevant transcripts and revise the grouping as the study develops. A canvas is one possible way to offer that overview.
 
 ### Keep the project usable outside Research Bricks
+
+Build on existing standards such as Common Workflow Language (CWL) to make workflows easier to exchange in both directions. Document platform-specific requirements so other teams can judge what they can reuse and what they need to adapt.
 
 Researchers should be able to move between Research Bricks, their file manager and other applications throughout a study. They should know where their work lives and remain able to continue if they stop using Research Bricks.
 
@@ -329,6 +345,8 @@ These are directions to prototype. Check how the interaction feels after a day o
 - **Community:** How can users and contributors participate?
 - **Partnerships:** Which relationships could help us deliver and distribute value?
 - **Sales and adoption:** How might people or organizations move from discovery to sustained use?
+
+Participate in the communities researchers already choose, from online forums to conferences. Recommend other projects when they serve a need well. Help create welcoming places for discussion where gaps exist. Participation should be possible without joining a Research Bricks channel.
 
 ## 11. Validation & learning
 
