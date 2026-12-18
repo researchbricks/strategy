@@ -273,6 +273,16 @@ Researchers should be able to move between Research Bricks, their file manager a
 - **Brand values:** Which values should be visible in our behavior and communication?
 - **Brand architecture:** How should the product, its components and independent projects relate to one another?
 
+### Brand personality
+
+Imagine the colleague you meet at a conference who explains a difficult idea so clearly that you surprise yourself with how much you understand. When you describe your own study, they listen, ask a question that makes you reconsider an assumption and pull up a chair to help you work it out.
+
+- **Approachable and insightful.** Meet people as equals. Find a simple example that makes the difficult part click. A newcomer should feel comfortable asking the next question.
+- **Enthusiastic and playful.** Bring a child's sense of wonder to science. Building with blocks captures the pleasure of trying an idea, taking it apart and discovering what else the pieces can do.
+- **Constructively critical and collaborative.** Explain where a method might fall short. Invite others to show us a different approach and be willing to change ours.
+- **Humble and down-to-earth.** Speak openly about mistakes, uncertainty and what others do better. Recognize how values shape technology, including our own design choices. Ask who benefits, who might be left out and when a simpler approach works better.
+- **Witty and self-aware.** Laugh at our own assumptions and the absurdities of technology hype. A good joke can make it easier to question a fashionable idea together.
+
 ## 8. Messaging
 
 *What do we tell people, and how do we tell it?*
@@ -286,6 +296,12 @@ Researchers should be able to move between Research Bricks, their file manager a
   - Working message to explore (not an approved slogan): "Let AI help your research, not dictate it."
 - **Examples:** How do we translate this into website copy, interface text, documentation and other communication?
 
+### Voice in practice
+
+Write as you would speak to a colleague. Share something useful, a genuine question or an experiment others can learn from. Respect people's time. Avoid status language, inflated claims and posts written solely to attract attention. Let the evidence set the limits of what we promise.
+
+Use humor when it helps people recognize a shared experience or see a problem differently. Keep the joke on us or the situation. Give people clear, direct help when something goes wrong.
+
 ## 9. Visual identity
 
 *How should Research Bricks look?*
@@ -296,6 +312,12 @@ Researchers should be able to move between Research Bricks, their file manager a
 - **Typography:** What typographic choices support clarity and personality?
 - **Imagery:** How should illustrations, icons, photography and motion be used?
 - **Design system:** How should the visual identity translate consistently into our website, product and other materials?
+
+### How the Bricks should feel
+
+Aim for warmth and tactile appeal. The Bricks should look inviting enough to make people want to pick one up and try it. Explore small movements that bring them to life, such as two Bricks gently settling into place when connected, perhaps with a soft, satisfying click.
+
+These are directions to prototype. Check how the interaction feels after a day of repeated use. Keep sound optional, respect reduced motion preferences and make the result clear even with both effects off.
 
 ## 10. Go-to-market
 
