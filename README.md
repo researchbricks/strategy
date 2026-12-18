@@ -334,7 +334,7 @@ These are directions to prototype. Check how the interaction feels after a day o
 
 *How do we know whether our choices are right?*
 
-We explore a wide range of ideas, test our assumptions with researchers and build only what the evidence shows they need.
+We explore a wide range of ideas, test our assumptions with researchers and build only what the evidence shows they need. Our own projects give us a starting point. We regularly seek out researchers beyond our own networks and revisit our assumptions as society, organizations, technology and research practices change.
 
 - **Assumptions:** What are we assuming about people, the market, value and feasibility?
 - **Uncertainties:** Which unanswered questions could change our direction?
