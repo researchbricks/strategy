@@ -312,6 +312,8 @@ Researchers should be able to move between Research Bricks, their file manager a
 
 *How do we know whether our choices are right?*
 
+We explore a wide range of ideas, test our assumptions with researchers and build only what the evidence shows they need.
+
 - **Assumptions:** What are we assuming about people, the market, value and feasibility?
 - **Uncertainties:** Which unanswered questions could change our direction?
 - **Experiments:** How can we test the most important assumptions with the least unnecessary work?
