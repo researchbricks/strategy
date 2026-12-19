@@ -289,6 +289,24 @@ Researchers should be able to move between Research Bricks, their file manager a
 - **Brand values:** Which values should be visible in our behavior and communication?
 - **Brand architecture:** How should the product, its components and independent projects relate to one another?
 
+### Brand promise
+
+Working version
+
+> If you’re curious, you’re welcome here. We’ll help you understand research methods, put them to work and build on them, so you can discover what you’re capable of.
+
+Curiosity is enough to get started. Show the range of possibilities from the first visit, from planning a first interview to working with an advanced statistical method. People can be experts in one area and beginners in another.
+
+- **Clarity.** I can see at a glance what a method is for and how it fits into my research.
+- **Accessibility.** I can find a starting point and get help whenever I need it.
+- **Empowerment.** I can try the method, adapt it to my question and share what I learn.
+- **Integrity.** I can trace the sources, see where the method falls short and judge whether it fits. Even familiar concepts deserve references. Credit multiple contributions where the history is shared.
+- **Freedom.** I can choose my own approach and how deeply to explore it.
+
+Use progressive disclosure. Start with an overview and let people go straight to an example, a tool or the underlying research. When an advanced technique assumes an unfamiliar concept, link to a short explanation and make it easy to return without losing their place. Keep limitations that affect the choice visible upfront.
+
+We hold our own work to these expectations and [help other creators apply them](https://github.com/researchbricks/platform/issues/3).
+
 ### Brand personality
 
 Imagine the colleague you meet at a conference who explains a difficult idea so clearly that you surprise yourself with how much you understand. When you describe your own study, they listen, ask a question that makes you reconsider an assumption and pull up a chair to help you work it out.
