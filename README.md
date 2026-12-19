@@ -1,394 +1,260 @@
-# Research Bricks Strategy
-
-A working document for the strategy, vision and positioning of Research Bricks.
-
-The questions below are an agenda for discussion, not settled decisions. Work through them together, one section at a time. Record agreed decisions, keep unanswered questions open, and distinguish assumptions from evidence. Revisit earlier choices as we learn.
-
-## 1. Purpose & vision
-
-*Why do we exist, and what future do we want to help create?*
-
-### Purpose
+# Research Bricks
 
 **Make better research possible for everyone.**
 
-We believe everyone who wants to conduct research should have access to good research methods and tools, regardless of their technical expertise or institutional affiliation. Democratizing this access is a fundamental value in itself.
+<a id="1-purpose--vision"></a>
 
-By removing barriers to better tools and methods, we aim to make higher-quality research possible for more people. Research can help us understand the world and one another, uncover blind spots and make better-informed decisions. The aim is to expand people's possibilities, not to oblige everyone to conduct research or to put research above human judgment, dialogue, lived experience or ethical considerations.
+## Why are we doing this?
 
-### Mission
+We want everyone who is curious about something to be able to investigate it. You shouldn't need a degree, a big budget or programming skills to get started.
 
-**Make research tools and methods accessible, help people use them well, and learn together what works, what doesn't, and why.**
+Good research can help us understand each other and spot things we've missed. When we have a decision to make, we want room for what the evidence tells us, what people have lived through and what matters to them.
 
-Our mission has four pillars:
+## How do we do that?
 
-- **Access:** Make research tools easy to discover, access, use and combine in real research workflows. Reduce technical and practical barriers, whether a tool is new and difficult to install or mature but difficult to integrate.
-- **Knowledge:** Help people find reliable methodological knowledge, relevant research and useful resources. Build on existing work, credit its authors and point people to good sources rather than unnecessarily reproducing them.
-- **Application:** Help people apply research methods thoughtfully and critically. Make methodological foundations, appropriate uses, limitations and practical guidance accessible at the point of use. This includes methods that do not inherently require software, such as formulating a research question or preparing an interview.
-- **Shared learning:** Encourage people to share experiences, experiments, results, uncertainties and methodological reflections, from informal exchanges to scientific publications. Contribute original research and facilitate dialogue through existing communities, publications, forums and events where appropriate. We do not need to own or host the community ourselves.
+You can spend an afternoon looking for a way to turn an interview recording into text. Even when you find a tool, you still have to get it running and check what it got wrong.
 
-The contribution of Research Bricks is to connect research tools, methodological knowledge and their practical application. Reuse and connect what already exists, and contribute new work where it adds value. These are commitments and directions, not claims about features that have already been implemented.
+We want to help in four ways.
 
-### Agreed principle: AI supports human judgment
+- **Find tools and methods.** Browse what's available, compare approaches and see which ones fit your question.
+- **Understand how they work.** See an example, learn where the method falls short and follow the sources if you want to dig deeper.
+- **Use them in your own research.** Get help writing your first interview questions, run a tool on a recording or connect several tools you already use.
+- **Build on each other's work.** Share a method, explain how you adapted it and invite others to test it. Tell each other what worked, what went wrong and why.
 
-Keep people and their research goals at the center, not AI. AI is one possible research tool, not the defining purpose of Research Bricks.
+## What would we like to see change?
 
-Use AI to offer another perspective, ask critical questions, highlight possible blind spots and assist with research tasks. Never treat it as the arbiter of good or bad research or let its advice dictate the research process.
+*Work in progress. We'll come back to this after reviewing the [environmental scan](https://github.com/researchbricks/environmental-scan).*
 
-Be transparent about AI involvement and the limitations of its advice. Model outputs are shaped by training data, model design, instructions and context; they can emphasize some perspectives and overlook others. AI advice is not neutral, may be incomplete or mistaken, and should remain open to critical scrutiny. Explain relevant limitations and disclose what is known about the models and their use, without inventing details about training data.
+What gets in the way when someone wants to try a research method? Sometimes the explanation is hard to follow, the setup takes too long or the tools require skills they haven't learned. Sometimes they think, “I'm not a researcher. Can I do this?”
 
-Researchers retain responsibility for methodological choices, interpretation and decisions. AI should inform their judgment, not replace it.
+We want it to feel natural to try a method, question how well it works and share what you learn. That includes methods people have used for years and ones someone has just published.
 
-### Vision
+## What matters to us?
 
-**A world where anyone can easily build on advances in research, and where exploring, questioning and sharing methods is a natural part of doing research.**
+- **Welcome everyone.** Help people get started with the time, money and experience they have. Give experienced people a direct route to the tools they need.
+- **Be open.** Share how we develop our methods and software so others can inspect, question and improve them. Say what we can't see inside someone else's tool.
+- **Be honest.** Explain what we've tested, where we found bias or mistakes and what we still don't know. Say so even when it makes our own work look less impressive.
+- **Let people decide.** People choose their methods, tools and whether to use AI. They should know where their data is and be able to take their work elsewhere.
+- **Keep it simple.** Respect people's time. Use a familiar example or a picture when it saves a page of explanation. If we're struggling to explain something, check how well we understand it.
+- **Stay curious.** Try unfamiliar approaches. Ask whether a favorite method still fits the question.
+- **Work together.** Give credit, invite criticism and contribute to the projects we rely on. Link to a good explanation someone has already written.
 
-New research methods and tools can be explored and applied without unnecessary technical or practical barriers. Advances need not remain confined to academic publications before becoming usable. People can experiment with emerging techniques, understand their methodological foundations and limitations, and share what they learn.
+## When is this a success?
 
-Knowledge and experience can flow in both directions across academic, commercial, fundamental and applied research contexts. Researchers can build on each other's discoveries and practical experiences, regardless of their technical background. Technical expertise remains valuable, but lacking it should not unnecessarily exclude people.
+We'll be happy if people keep coming back because Research Bricks helps them do better research.
 
-Exploring, questioning and sharing methods becomes easier and more natural in everyday research, rather than an obligation to adopt every new technique. The aim is to enable a culture of critical inquiry and shared learning, not to prescribe how everyone must conduct research.
+We'll be even happier if people share their own methods, improve each other's tools and build applications we hadn't thought of.
 
-### Values
+Someone building a different platform that works with Bricks is a good reason to ask what they needed. They might serve a small group particularly well. They might also have spotted something we missed.
 
-Our values guide our decisions, especially when they conflict with commercial interests or convenience.
+People should be able to share Bricks, skills and methods without depending on us. The founder can keep leading the platform while others build alternatives. We'd like more people to help maintain it over time. How many countries we reach and how much the founder earns tell us little about how useful the work is.
 
-#### Accessibility
+<a id="2-customer--market"></a>
 
-Everyone who wants to conduct good research should have the opportunity to do so. Access to knowledge and the means of acquiring knowledge helps people understand the world, participate in society and make informed decisions about their own future. Remove unnecessary technical, practical and financial barriers. Accessibility does not mean every service must be free: infrastructure and convenience can have real costs. Preserve independent ways of accessing and using research methods and tools wherever possible.
+## Who are we starting with?
 
-#### Openness
+We're starting with people who do user experience (UX) research and design. It's work we know firsthand, and we can sit down with colleagues to see where things go wrong. We'll start with tasks people can do on an ordinary laptop or with modest computing power.
 
-Share knowledge and technology so others can inspect, question, reuse and develop them in ways we may not anticipate. Develop our own research methods and algorithms as openly as possible, making them available for scientific scrutiny rather than relying on trust in our organization. Prefer open technology and standards, and contribute back where we can. Openness is our guiding principle, not a requirement we impose on every researcher. Be explicit about the limits of openness when using third-party technology.
+We still need to find out who else faces similar problems. We haven't decided who to focus on next.
 
-#### Scientific integrity
+### Where does the work get difficult?
 
-Be honest about how methods work, what the evidence supports, where they fail and what remains unknown, even when disclosure is commercially inconvenient. Make methods open to criticism and evaluation. Treat limitations, bias, mistakes and unexpected results as opportunities to learn and improve. Never imply that a method is validated merely because it is available through Research Bricks.
+Here's one example from our own experience in consultancy.
 
-#### Human agency
+1. A client explains the problem in a Teams call. Fathom records it. More details arrive by email and in documents.
+2. We pull those details together into a project brief and research plan in Word. We recruit participants using email and Excel.
+3. We record interviews in Teams or Fathom. Sometimes the only usable recording is on a phone.
+4. To analyze an interview, we gather the transcript, the questions in Word and the promises we made in those early conversations. We copy material between folders, ChatGPT and Miro.
+5. We move quotes, screenshots and findings into Miro or Figma. How easily could a colleague find the original recording to check a quote?
 
-Enable informed choices without imposing a particular research approach, tool or AI assistant. Make relevant implementation details, model identity, research-facing prompts, inputs, data flows and limitations readily understandable and inspectable to the extent they are known and accessible. Clearly identify information that is unavailable. Researchers should know where their data is held, retain control over their workflows and be able to export their data and work with alternatives without artificial lock-in. Follow the [principle that AI supports human judgment](#agreed-principle-ai-supports-human-judgment).
+The project folder already does a lot well. We know where the files are. We can open them, back them up and share them. What's hard is seeing how the pieces fit together.
 
-#### Simplicity
+### What else have we run into?
 
-Remove unnecessary complexity from tools, workflows, interfaces, visuals and language without sacrificing accuracy or depth. Use technical terms when they add precision, not to signal expertise. Respect people's time: say or show only what adds value. When an explanation becomes unnecessarily complicated, reconsider whether we understand the idea well enough and have found the right mental model. Simplicity is the result of understanding something well enough to make it accessible to others.
+- Finding a transcription tool such as Whisper is one step. Installing it and helping a colleague run it on a different computer can take longer than expected.
+- We used AI to write a script that pulled screenshots from a screen recording. Next time we needed it, we had to start again. We couldn't easily share it or check that it always picked the right frames.
+- A short task in a Python notebook took longer because we had to look up how to install Jupyter and troubleshoot it in the terminal.
+- When we ask AI to help label interview passages, we keep explaining the method from scratch. It's hard to check later which instructions shaped the result.
 
-#### Curiosity
+These are our own experiences. We need to ask other people what slows them down, what they skip and what already works well for them.
 
-Stay open to new questions, methods and technologies. Experiment, challenge assumptions and investigate limitations instead of accepting familiar approaches uncritically or adopting novelty for its own sake.
+Our [UX activity notes](research/ux-activity-landscape.md) cover work from the first brief through interviews, surveys, analysis, design, testing and follow-up. The [tool inventory](research/technology-landscape.md) lists software we could try. For each task, we want to know what people would happily automate, what they want to do themselves and how they protect participants' data.
 
-#### Collaboration
+<a id="3-value-proposition"></a>
 
-Recognize that no individual or organization has all the answers. Build on existing research, software and open standards, credit contributors and share what we learn. Support the communities that make Research Bricks possible rather than appropriating their work.
+## How would this help?
 
-### Ambition
+Here's what we hope people will be able to do.
 
-Build a high-quality toolkit that genuinely helps researchers. This is the primary measure of success.
+- **Try something new.** Find a method, see when it fits and try it without spending the day setting up software.
+- **Keep track of a project.** See which question a finding answers and go back to the exact passage or image behind it.
+- **Work with others.** Give a colleague a tool they can run, ask them to check the result and learn from what they change.
 
-The larger ambition is for an ecosystem to grow around it, in which researchers, developers and other contributors can build on each other's work, share tools and knowledge, and improve research together.
+An overview can bring some peace of mind. Knowing where to find help can give you the confidence to try something unfamiliar. The tools should be useful even if you're the only person using them.
 
-People should be able to create, exchange and adapt Bricks, skills and methods independently of the founder and the Research Bricks platform. A compatible platform built by another team can be a sign of success. Ask what prompted it. A specialist community may need a different interface, or the team may have discovered a limitation we can address.
+### How can we check each other's work?
 
-The founder can continue to lead the platform while others develop alternatives. Sharing maintenance over time would help the platform endure. The project can succeed even if it never generates personal income for its founder.
+Writing a script with AI can be quick. Checking it takes time. Could people save some of that work by sharing the script, the tests and the cases where it failed?
 
-International adoption would be welcome, but geographic reach and scale are not goals in themselves. Prioritize genuine value and quality over growth for its own sake.
+For example, a test can show whether a script extracts the requested frame. Deciding whether that frame fairly represents what a participant did takes a different kind of judgement.
 
-## 2. Customer & market
+Someone asking their team to try a tool may need to explain who has tested it, under what conditions and what the team should check for itself. Give makers a way to share those details, get credit and ask for criticism. A question at a conference might give the maker a new test to try.
 
-*Who are we doing this for, and what do they need?*
+<a id="4-positioning"></a>
 
-- **Target audiences:** Who might use, buy, contribute to or benefit from Research Bricks?
-- **Customer needs:** What are people trying to achieve? What functional, emotional and social needs are involved?
-- **Problems:** Where do people struggle today? Which problems matter most?
-- **Current behavior and alternatives:** How do people solve these problems now, including manual work, existing tools and doing nothing?
-- **Market:** What segments exist? Which are most promising, and what do we know about their needs?
-- **Evidence:** Which needs have we observed, and which are still assumptions?
+## Why would someone choose Research Bricks?
 
-### Initial audience
+We don't know yet. A project folder, a spreadsheet and a few familiar tools may already do the job. Some people might only want a quick way to transcribe a recording. Others might want one place to plan and carry out a study.
 
-Start with UX researchers and their immediate collaborators in applied research, particularly the founder's own consultancy practice. This is a practical starting point because of direct domain knowledge, access to users and short feedback loops, not evidence that UX research is the largest or most attractive market. Academic researchers, other applied researchers, professionals and independent researchers remain relevant potential audiences. No order of expansion has been agreed. Initially focus on workflows feasible on personal computers or with modest computing resources rather than specialized high-performance computing.
 
-### Observed problems and needs
 
-The following are grounded in the founder's experience, not yet validated across the market:
+- What did people use last time? What did they leave out?
+- What could they do with Research Bricks that was difficult before?
+- Who benefits enough to change how they work? How could we show the difference?
+- What would they call it when explaining it to a colleague?
 
-- **Discovery:** Find suitable tools and methods quickly.
-- **Accessibility:** Use tools without repeated installation, programming or operating-system compatibility problems.
-- **Interoperability:** Combine tools without manual copying, conversion and transfer.
-- **Reusability:** Avoid repeatedly generating or installing temporary solutions.
-- **Collaboration:** Share tools and workflows with colleagues regardless of technical background.
-- **Reliability:** Understand how well tools work, their evidence and limitations.
-- **Reproducibility:** Reconstruct and repeat research processes.
-- **Context fragmentation:** Keep research questions, client commitments, communications, documents, recordings and findings connected across the project rather than repeatedly reconstructing context for people or AI.
+<a id="5-business-model"></a>
 
-Limited project time compounds these problems. Examples include transcribing existing recordings with Whisper, extracting screenshots from think-aloud videos using disposable AI-generated Python scripts, prompting AI for grounded-theory coding or thematic analysis, and combining audio and visual analysis for richer interview transcripts. Richer transcripts are a desired capability, not an established validated method.
+## How do we cover the costs?
 
-### Current workflow: consultancy example
+Hosting, maintenance, documentation and support take time and money. We want to pay people fairly for that work. We're comfortable with others earning money from compatible products too.
 
-- Sales and briefing: Teams meetings, Fathom recordings/transcripts, email and documents.
-- Research preparation: consolidate client context and create kickoff documents and research plans in Word.
-- Recruitment: email and Excel.
-- Data collection: Teams, Fathom and occasional smartphone recordings.
-- Analysis: manually gather transcripts, research questions and prior commitments; use ChatGPT, scripts and Miro; repeatedly formulate methodological prompts.
-- Synthesis and design: transfer findings, quotations and screenshots to Miro and Figma.
+We want people to be able to run the software themselves. If they pay us to run it for them, they should still be able to leave with their work intact. We want to keep prices fair, especially when every euro spent on a service comes out of a research budget.
 
-This is one illustrative workflow, not a comprehensive map of UX research or design. Map the full UX research and design process, including existing tools, handoffs, possible automation and tasks where human judgment should remain central. Explore how the product can help researchers discover useful automation opportunities without assuming that every technically automatable task should be automated.
+### What could pay for the work?
 
-### What the project folder already does well
-
-In the founder's practice, the research plan and transcripts live in local folders alongside links to Teams meetings and emails. Miro helps map the findings at the end. There is no single place to see how the whole study fits together.
-
-The folder offers something worth preserving. Researchers know where their files are, can open them in familiar applications, back them up and pass them to a colleague. They want to keep those freedoms while gaining a clearer view of the project.
-
-### Working activity map: UX research and design
-
-A provisional, non-linear inventory to investigate, not a validated process model:
-
-- Project definition: briefing, stakeholder conversations, problem exploration and scope.
-- Exploration: desk research, literature, existing data and benchmarking.
-- Research preparation: research questions, method selection, plans and discussion guides.
-- Recruitment: screening, scheduling, consent and participant management.
-- Data collection: interviews, observations, surveys, usability testing and analytics.
-- Data preparation: transcription, anonymization, cleaning, screenshots and structuring.
-- Analysis: coding, thematic analysis, statistics and behavioral analysis.
-- Synthesis: patterns, insights, needs, journeys and recommendations.
-- Ideation: brainstorming, concepts and possible solutions.
-- Design: wireframes, interaction design, visual design and prototypes.
-- Evaluation: concept testing, usability, accessibility and experiments.
-- Communication: reporting, presentations and stakeholder handover.
-- Follow-up: measuring effects, iteration, knowledge management and reuse.
-
-Collaboration, project context, documentation, privacy and quality assurance cut across these activities. For each activity, investigate current tools, friction, opportunities for automation or human support, methodological constraints and integration needs.
-
-**Additional observed example:** Installing and launching Jupyter for a short Python notebook task required Homebrew, terminal troubleshooting and remembering installation steps. Even established applications can impose unnecessary setup costs. The need is rapid access to a working tool, not necessarily a new algorithm.
-
-### Hypothesis: shared foundations for AI-assisted work
-
-AI can generate code quickly, but reviewing, testing and methodologically validating that code takes time. Repeated ad hoc generation may waste effort and lose reusable knowledge. Explore whether shared, inspectable, tested Bricks can let researchers and AI build on a common foundation, distributing the cost of validation and improving reuse. Distinguish software correctness from methodological validity. Validate this hypothesis with other researchers; its prevalence and benefits are not yet established.
-
-## 3. Value proposition
-
-*What value do we create for people?*
-
-- **Core value:** What outcome should Research Bricks help someone achieve?
-- **Functional value:** What becomes easier, better or more possible?
-- **Emotional value:** How should using Research Bricks make someone feel?
-- **Social value:** Does it help people collaborate, share knowledge or establish trust?
-- **Pain relievers and gain creators:** Which problems do we alleviate and which desired outcomes do we enable?
-- **Evidence of value:** How will we demonstrate that these benefits are real?
-
-### Working value proposition
-
-> Research Bricks brings research tools, methods and knowledge together in a flexible workspace where researchers can think, experiment and build on each other's work.
-
-These are intended benefits grounded in the founder's experience. Their importance to other researchers remains to be tested.
-
-- **Tools.** Discover and try a method, run a tool or convert a file without repeatedly solving installation and compatibility problems. Reuse a workflow and share it with a colleague who has a different technical background.
-- **Workspace.** See how questions, sources, methods and findings relate. Act on the material directly and retrace how a result was produced. Keep the freedom to work elsewhere at any point.
-- **Community.** Learn from others' experiments, exchange criticism and improve tools together. The tools and workspace should already be useful to someone working alone.
-
-### Emotional value
-
-An overview can bring peace of mind and a sense of control. Having tools within reach can make unfamiliar methods exciting to explore and give researchers confidence that they can handle unexpected problems. Being able to switch tools freely also makes it easier to try something new.
-
-**Informed confidence** matters even before adoption. A researcher may need to persuade colleagues to allow a small experiment. Knowing who tested a tool, under which conditions, where it failed and what remains uncertain helps them explain why a trial is worthwhile and what the team should check before relying on its results.
-
-### Social value and shared validation
-
-Researchers can ask peers to challenge a choice of method or share how a tool performed in a different setting. Makers can gain recognition, find collaborators and invite criticism of an early tool whose validity is still uncertain. These exchanges can happen in existing communities, papers or events.
-
-Preserve the distinction between peer feedback, evidence that the software works as described and evidence that the method suits a particular research question. Shared validation is valuable when others can inspect the tests, reproduce them and report conflicting results.
-
-## 4. Positioning
-
-*Why would the right people choose Research Bricks over their alternatives?*
-
-- **Competitive alternatives:** What would people use if Research Bricks did not exist?
-- **Unique capabilities:** What can we offer that those alternatives cannot, or cannot offer as well?
-- **Customer value:** Why do these differences matter?
-- **Target customers:** For whom is that value particularly important?
-- **Market category:** What kind of product should people understand Research Bricks to be?
-- **Positioning statement:** How can we summarize our audience, category, value and differentiation?
-- **Reasons to believe:** What evidence supports our positioning?
-
-### Working positioning hypothesis
-
-A flexible research environment is one possible category. Compare it with the combination researchers already use — project folders, individual tools, ad hoc scripts and familiar collaboration software. Investigate when a connected overview matters enough to change habits and when access to a single tool is sufficient. Researchers may continue to organize their work in Miro or present findings in Miro, Word or PowerPoint. The category and differentiation remain open.
-
-## 5. Business model
-
-*How can we create, deliver and sustain value?*
-
-- **Revenue model:** Who might pay, for what, and how?
-- **Pricing:** What pricing principles or models are appropriate?
-- **Costs and resources:** What do we need to develop, operate and maintain the product?
-- **Channels and relationships:** How will people access the product and receive support?
-- **Key activities and partners:** What should we do ourselves, and where should we collaborate?
-- **Open-source strategy:** What should remain open? How can the business coexist with independent open projects and contributors?
-- **Sustainability:** What conditions would make the model viable over time?
-
-### Financial sustainability
-
-Keep our own methods and algorithms as open and independently usable as possible. We welcome commercial services and compatible products, including those built by others. Fair prices can cover operating costs, compensate people for their work and leave room for profit. Avoid exploiting dependence, especially where fees consume funds intended for public-interest research. Preserve a practical choice to self-host, take data elsewhere and continue working with it.
-
-Funding options to explore include:
-
-- Managed hosting, cloud computing, storage, AI services and team collaboration.
-- Enterprise support, consultancy, training and custom development.
+- Hosting, storage, computing power, AI services and tools for working together.
+- Support contracts, training, advice and custom development.
 - Sponsorships, donations and research grants.
 
-Explore ways to share revenue with contributors and maintainers. Invite people to share improvements and what they learn from adapting the software. Whether licenses should require reciprocity, and for which components, remains open. No pricing or funding model has been selected.
+We haven't chosen a model or set prices. What will it cost to maintain the project? Who would pay for which services? How could we share income with the people who maintain the tools we use?
 
-## 6. Product strategy
+We'd like people to share improvements. We still need to decide whether some licenses should require that and which parts of the project this would apply to.
 
-*What should we build to deliver the value we promise?*
+<a id="6-product-strategy"></a>
 
-- **Product vision:** What should the product make possible?
-- **Core use cases:** Which jobs and research workflows should we address first?
-- **Core capabilities:** What must the product be able to do?
-- **Design principles:** How should the product work and feel?
-- **Scope and non-goals:** What will we deliberately not build?
-- **Priorities:** What should we prototype, test and develop first?
-- **Trust and quality:** How should we address methodological rigor, transparency, privacy and reliability?
+## What should we build?
 
-**Agreed direction:** Apply the [AI principle](#agreed-principle-ai-supports-human-judgment) throughout the product, including Buddy and any AI-enabled Bricks. When developing the product, explore how each Brick can make its methodological foundations, suitable uses, limitations, sources and evidence visible, and support sharing experiments and experiences. AI may help people critically reflect on research questions or interview guides, but must not be presented as a final methodological authority. The implementation and validation of these ideas remain open.
+We want people to arrange their research as they see fit. These are ideas to try. We haven't decided which to build first.
 
-**Open and proprietary technology:** Prefer open technology for our own work, while respecting researchers' freedom to use external closed technology. Research Bricks may also need to rely on proprietary third-party services (for example, an AI model for Buddy) when an appropriate open alternative is not feasible. Disclose those dependencies, what is and is not inspectable, and their known limitations.
+### Can we give people an overview they can work with?
 
-**Possible Brick catalog or store (direction to explore):** Third-party Bricks with closed dependencies need not be excluded solely because they are closed. If we publish or distribute them, make their provenance, dependencies, known biases, evaluation results, untested conditions and limits of inspectability clear to users before use. Disclosure applies to open tools too; openness alone does not establish quality. A listing must not imply scientific endorsement or complete validation. Admission criteria, evaluation requirements, treatment of serious risks and the design of any catalog remain open.
+On a canvas, you might put a question next to a meeting link, a screenshot and a reminder. Add a method such as thematic analysis and you could see when it fits, what to watch out for and how to start looking for patterns in your interviews.
 
-**Buddy:** Explore open models and providers alongside proprietary alternatives, considering methodological transparency, practical feasibility and cost. No model or provider has been selected.
+You might also prefer to organize everything in Miro and present the results in Word or PowerPoint. What would help you use a Brick there?
 
-**Direction to explore: integration and project context.** Bricks may connect to existing services (such as email, Word, Fathom, Miro and Figma) through authorized APIs, as well as perform research methods and data processing. Explore data access, transfer and publication as uses of the same Brick concept, not necessarily separate technical types. Investigate how relevant project context can remain available across workflows and AI interactions, with appropriate permissions and researcher control. Specific integrations, architecture and feasibility remain open.
+### Can people keep working in their own folders?
 
-**Direction to explore: application access.** In addition to executing Bricks and connecting to external services, explore opening existing research applications directly from a shared workspace, potentially with on-demand browser-based environments such as JupyterLite, or links to external applications. Reuse existing software rather than rebuilding it. Investigate file compatibility, runtime limitations, security and setup costs before choosing an implementation. Whether application launchers or integrations should themselves be Bricks remains open.
+Try connecting a project folder. Open a video and its transcript, correct the transcript in another editor and return to Research Bricks. Does the correction show up in the same file? What happens if two people edit it or someone moves the video?
 
-### Provide structure without imposing a process
+If you leave, can you also take your notes, groups and links between questions and findings with you?
 
-Thinking, organizing, doing and learning overlap. Studies often reuse familiar components in different combinations. Let researchers arrange them around the needs of each project.
+### What can we reuse?
 
-**Canvas concept to test.** A researcher might group a brief, subquestions, meeting links, screenshots and reminders around a question. Adding thematic analysis could bring guidance on when it fits, how to use it and common pitfalls into view. The researcher could then work directly with the relevant transcripts and revise the grouping as the study develops. A canvas is one possible way to offer that overview.
+- **Workflows.** Build on standards such as Common Workflow Language (CWL). Test whether people can bring a workflow in, change it and use it elsewhere. Explain which steps depend on our software.
+- **Connections.** Explore ways to bring in selected emails, Word files and Fathom transcripts or send a finding to Miro or Figma. Show people what will move and ask before sharing it.
+- **Applications.** Try opening a notebook in JupyterLite or linking to an existing application. Check which files and packages work, what needs installing and where the data goes.
+- **Richer transcripts.** Explore linking words to pauses, laughter and screen activity. A pause tells us how long someone stopped speaking. We still need to find out why.
 
-### Keep the project usable outside Research Bricks
+Which of these belong in a Brick? Which work better as links to tools people already know?
 
-Build on existing standards such as Common Workflow Language (CWL) to make workflows easier to exchange in both directions. Document platform-specific requirements so other teams can judge what they can reuse and what they need to adapt.
+### What should people know before using a Brick?
 
-Researchers should be able to move between Research Bricks, their file manager and other applications throughout a study. They should know where their work lives and remain able to continue if they stop using Research Bricks.
+Show what it does, when it helps, what can go wrong and where the method comes from. Explain how others tested it and what remains untested. Being listed in Research Bricks tells you nothing by itself about whether a method suits your study.
 
-**Folder connection to test.** Let a researcher select an existing folder and work with the same recognizable files, such as an MP4 recording and a VTT transcript. Test whether a colleague can correct the transcript in another editor, return to the workspace and find the correction without importing a second copy. Check how renames, concurrent edits and broken links affect the project.
+We prefer open tools. People can choose other software too. If a Brick relies on a closed service, explain what it sends, which parts we can check and which we can't. A future catalog would need clear rules about what we list and how we deal with risks. Those rules are still open.
 
-**Open question.** If the researcher leaves, how can they also retain the context they added, including notes, groupings and links between questions, evidence and findings? The storage and synchronization design remains open.
+<a id="agreed-principle-ai-supports-human-judgment"></a>
 
-## 7. Brand strategy
+### Who decides when to use AI?
 
-*What should Research Bricks stand for in people's minds?*
+You do. Buddy, our proposed AI helper, could ask what your interview guide misses or suggest another way to phrase a question. You decide what to change.
 
-- **Brand promise:** What should people consistently be able to expect from us?
-- **Brand personality:** What kind of character should the brand have?
-- **Desired perception:** How do we want people to describe and remember Research Bricks?
-- **Brand values:** Which values should be visible in our behavior and communication?
-- **Brand architecture:** How should the product, its components and independent projects relate to one another?
+The model, its training, the instructions and the material it sees all shape its suggestions. Show which model and provider a Brick uses, the instructions it receives, what it can see and where the data goes. Say what we don't know. Make it easy to check the advice and work without it.
 
-### Brand promise
+We still need to compare open models and hosted services for Buddy, including what they cost and what we can inspect.
 
-Working version
+<a id="7-brand-strategy"></a>
 
-> If you’re curious, you’re welcome here. We’ll help you understand research methods, put them to work and build on them, so you can discover what you’re capable of.
+## What can people expect from us?
 
-Curiosity is enough to get started. Show the range of possibilities from the first visit, from planning a first interview to working with an advanced statistical method. People can be experts in one area and beginners in another.
+<a id="brand-promise"></a>
 
-- **Clarity.** I can see at a glance what a method is for and how it fits into my research.
-- **Accessibility.** I can find a starting point and get help whenever I need it.
-- **Empowerment.** I can try the method, adapt it to my question and share what I learn.
-- **Integrity.** I can trace the sources, see where the method falls short and judge whether it fits. Even familiar concepts deserve references. Credit multiple contributions where the history is shared.
-- **Freedom.** I can choose my own approach and how deeply to explore it.
+### What do we promise?
 
-Use progressive disclosure. Start with an overview and let people go straight to an example, a tool or the underlying research. When an advanced technique assumes an unfamiliar concept, link to a short explanation and make it easy to return without losing their place. Keep limitations that affect the choice visible upfront.
+*Working version*
 
-We hold our own work to these expectations and [help other creators apply them](https://github.com/researchbricks/platform/issues/3).
+> If you're curious, you're welcome here. We'll help you understand research methods, put them to work and build on them, so you can discover what you're capable of.
 
-### Brand personality
+Someone who has run hundreds of interviews may be opening a statistics notebook for the first time. Let people choose how much help they want at each step.
 
-Imagine the colleague you meet at a conference who explains a difficult idea so clearly that you surprise yourself with how much you understand. When you describe your own study, they listen, ask a question that makes you reconsider an assumption and pull up a chair to help you work it out.
+- Show at a glance what a method helps you find out and when to avoid it.
+- Offer a first step and a quick way to go straight to the tool.
+- Give people an example they can try, adapt and share.
+- Link to sources, including for familiar methods. Credit the people who developed them.
+- When a step assumes knowledge someone lacks, explain the missing piece and bring them back to where they were.
 
-- **Approachable and insightful.** Meet people as equals. Find a simple example that makes the difficult part click. A newcomer should feel comfortable asking the next question.
-- **Enthusiastic and playful.** Bring a child's sense of wonder to science. Building with blocks captures the pleasure of trying an idea, taking it apart and discovering what else the pieces can do.
-- **Constructively critical and collaborative.** Explain where a method might fall short. Invite others to show us a different approach and be willing to change ours.
-- **Humble and down-to-earth.** Speak openly about mistakes, uncertainty and what others do better. Recognize how values shape technology, including our own design choices. Ask who benefits, who might be left out and when a simpler approach works better.
-- **Witty and self-aware.** Laugh at our own assumptions and the absurdities of technology hype. A good joke can make it easier to question a fashionable idea together.
+We expect this of our own tools and want to [help other makers do the same](https://github.com/researchbricks/platform/issues/3).
 
-## 8. Messaging
+<a id="brand-personality"></a>
 
-*What do we tell people, and how do we tell it?*
+### What are we like to work with?
 
-- **Brand narrative:** What is our story?
-- **Core message and key messages:** What should people understand and remember first?
-- **Supporting arguments:** What examples and evidence substantiate our messages?
-- **Voice & tone:** How should our language sound in different situations?
-- **Terminology:** What names and words do we use, and which do we avoid?
-- **Taglines and metaphors:** Which short phrases or ideas help communicate our positioning?
-  - Working message to explore (not an approved slogan): "Let AI help your research, not dictate it."
-- **Examples:** How do we translate this into website copy, interface text, documentation and other communication?
+We'd like to be the colleague who explains something tricky so clearly that you surprise yourself with how much you understand. When you describe your own study, they pull up a chair, ask a good question and help you work out what to try.
 
-### Voice in practice
+- Share the fun of finding something out. Leave room to play, take things apart and try again.
+- Ask difficult questions kindly. Be ready to change your mind.
+- Admit mistakes and laugh at your own assumptions.
+- Ask who a design choice helps and who it leaves out. That goes for our own software too.
 
-Write as you would speak to a colleague. Share something useful, a genuine question or an experiment others can learn from. Respect people's time. Avoid status language, inflated claims and posts written solely to attract attention. Let the evidence set the limits of what we promise.
+We still need to learn how people describe us and decide how to present the platform, Bricks and Buddy alongside independent projects.
 
-Use humor when it helps people recognize a shared experience or see a problem differently. Keep the joke on us or the situation. Give people clear, direct help when something goes wrong.
+<a id="8-messaging"></a>
 
-## 9. Visual identity
+## How do we talk about our work?
 
-*How should Research Bricks look?*
+Write the way you'd explain something to a colleague. Start with what they're trying to do. Use a technical term when it makes the explanation more precise, and explain it where it first comes up.
 
-- **Visual concept:** What should our appearance communicate?
-- **Logo and symbols:** What visual identifiers do we need?
-- **Colors:** What palette supports the desired identity?
-- **Typography:** What typographic choices support clarity and personality?
-- **Imagery:** How should illustrations, icons, photography and motion be used?
-- **Design system:** How should the visual identity translate consistently into our website, product and other materials?
+If we share an experiment, say what we tried, what happened and what we'd do differently. If we have a question, ask it. A useful post can help someone who never uses Research Bricks.
 
-### How the Bricks should feel
+A little humor can help us question the latest claims about technology. When someone has lost work or needs to understand a risk, help them directly.
 
-Aim for warmth and tactile appeal. The Bricks should look inviting enough to make people want to pick one up and try it. Explore small movements that bring them to life, such as two Bricks gently settling into place when connected, perhaps with a soft, satisfying click.
+One line we're trying out is “Let AI help your research, not dictate it.” We haven't settled on a tagline. We still need to test which examples and words people understand on the website, in the software and in our guides.
 
-These are directions to prototype. Check how the interaction feels after a day of repeated use. Keep sound optional, respect reduced motion preferences and make the result clear even with both effects off.
+<a id="9-visual-identity"></a>
 
-## 10. Go-to-market
+## How should it look and feel?
 
-*How do we reach the people who could benefit from Research Bricks?*
+We want the Bricks to look inviting enough to pick up and try. Two Bricks might settle into place with a soft click when you connect them. Would that still feel good after the fiftieth time?
 
-- **Initial audience:** Which users or customer segments should we reach first?
-- **Distribution:** How will people discover, access and start using the product?
-- **Marketing:** Which messages and channels are most appropriate?
-- **Community:** How can users and contributors participate?
-- **Partnerships:** Which relationships could help us deliver and distribute value?
-- **Sales and adoption:** How might people or organizations move from discovery to sustained use?
+Try it with sound off and with less motion. People should still see what happened. Sound should be optional.
 
-Participate in the communities researchers already choose, from online forums to conferences. Recommend other projects when they serve a need well. Help create welcoming places for discussion where gaps exist. Participation should be possible without joining a Research Bricks channel.
+We haven't chosen a logo, colors, typefaces or illustration style. We'll need to see how they work together in the software, on the website and in our guides.
 
-## 11. Validation & learning
+<a id="10-go-to-market"></a>
 
-*How do we know whether our choices are right?*
+## How will people find us?
 
-We explore a wide range of ideas, test our assumptions with researchers and build only what the evidence shows they need. Our own projects give us a starting point. We regularly seek out researchers beyond our own networks and revisit our assumptions as society, organizations, technology and research practices change.
+Start by listening where people already talk about research. That could be a forum, a conference or a conversation with colleagues. Recommend other projects when they fit. If people lack a welcoming place to talk, we can help create one. Everyone should be free to take part elsewhere.
 
-- **Assumptions:** What are we assuming about people, the market, value and feasibility?
-- **Uncertainties:** Which unanswered questions could change our direction?
-- **Experiments:** How can we test the most important assumptions with the least unnecessary work?
-- **Feedback:** How will we learn from researchers, developers, contributors and actual usage?
-- **Success criteria:** What outcomes and evidence would indicate that we are on the right track?
-- **Iteration:** When should we revisit our strategy, and how will we record what we learn?
+We still need to find out where people look for help, who they'd trust to recommend a tool and what would make a team keep using it. Which groups could we work with? How would someone share a Brick with a colleague or get approval to use it at work?
 
----
+<a id="11-validation--learning"></a>
 
-## Related repositories
+## How do we know we're helping?
 
-- [Platform](https://github.com/researchbricks/platform): product development and implementation.
-- [Branding](https://github.com/researchbricks/branding): messaging and brand identity guidelines derived from the strategy.
+Our own projects give us a starting point. We look beyond our usual circles and check our assumptions with people who work differently. We explore widely and build what people show us they need.
 
-## Frameworks for inspiration
+For example, give a colleague a recording and ask them to find the passage behind a finding. Watch them try it with their usual tools and with an early version of ours. Can they find the right passage, check the interpretation and correct a mistake without our help? What takes longer? What already works well?
 
-- Strategyzer: [Business Model Canvas](https://www.strategyzer.com/library/the-business-model-canvas) and [Value Proposition Canvas](https://www.strategyzer.com/library/the-value-proposition-canvas).
-- April Dunford: [Positioning resources](https://www.aprildunford.com/).
+Before each test, agree on what would change our minds. Afterwards, write down what we learned, what we changed and what we still need to check.
 
-These frameworks are starting points, not mandatory processes. Keep the structure useful and proportionate to the project's stage.
+Keep asking as research practices, technology and people's circumstances change. We've [listed what we need to work out](https://github.com/researchbricks/strategy/issues/1) to keep track of those changes.
+
+## Where can I find more?
+
+- [Platform](https://github.com/researchbricks/platform) — what we're building.
+- [Branding](https://github.com/researchbricks/branding) — how we write about it.
+- [Environmental scan](https://github.com/researchbricks/environmental-scan) — what we're learning about how people do research.
+
+Some of our questions came from Strategyzer's [Business Model Canvas](https://www.strategyzer.com/library/the-business-model-canvas) and [Value Proposition Canvas](https://www.strategyzer.com/library/the-value-proposition-canvas), and from [April Dunford's work on positioning](https://www.aprildunford.com/).
